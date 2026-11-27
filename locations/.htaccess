@@ -1,0 +1,8 @@
+# Fallback router for /locations/{slug}
+# Helps when the parent rewrite is skipped by the host.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^([a-z0-9\-]+)/?$ ../location.php?slug=$1 [L,QSA]
+</IfModule>

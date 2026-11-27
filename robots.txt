@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /config/
+Disallow: /includes/
+
+# Submit the absolute sitemap URL in Google Search Console.
+# Dynamic sitemap endpoint (rewritten): /sitemap.xml
+Sitemap: /sitemap.xml

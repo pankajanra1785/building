@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Prefer the dynamic sitemap at /sitemap.xml (rewritten to sitemap-xml.php)
+  which builds absolute URLs for the current host automatically.
+  This static file is a fallback reference list.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/index.php</loc><priority>1.0</priority></url>
+  <url><loc>/about.php</loc><priority>0.8</priority></url>
+  <url><loc>/services.php</loc><priority>0.9</priority></url>
+  <url><loc>/projects.php</loc><priority>0.7</priority></url>
+  <url><loc>/contact.php</loc><priority>0.8</priority></url>
+  <url><loc>/buildings.php</loc><priority>0.8</priority></url>
+  <url><loc>/structural-engineering.php</loc><priority>0.8</priority></url>
+  <url><loc>/architectural-designs.php</loc><priority>0.8</priority></url>
+  <url><loc>/planning-permissions.php</loc><priority>0.8</priority></url>
+  <url><loc>/estimation-boq.php</loc><priority>0.8</priority></url>
+  <url><loc>/construction.php</loc><priority>0.8</priority></url>
+  <url><loc>/land-survey.php</loc><priority>0.8</priority></url>
+  <url><loc>/layout-designing.php</loc><priority>0.8</priority></url>
+  <url><loc>/property-valuation.php</loc><priority>0.8</priority></url>
+  <url><loc>/rcc-steel-design.php</loc><priority>0.8</priority></url>
+  <url><loc>/rcc-structure.php</loc><priority>0.8</priority></url>
+  <url><loc>/steel-structures.php</loc><priority>0.8</priority></url>
+  <url><loc>/industrial-structures.php</loc><priority>0.8</priority></url>
+  <url><loc>/precast-pt-prestress.php</loc><priority>0.8</priority></url>
+  <url><loc>/sub-structures.php</loc><priority>0.8</priority></url>
+  <url><loc>/bridge-design.php</loc><priority>0.8</priority></url>
+  <url><loc>/seismic-wind-analysis.php</loc><priority>0.8</priority></url>
+  <url><loc>/etabs-staad.php</loc><priority>0.8</priority></url>
+  <url><loc>/building-testing-strengthening.php</loc><priority>0.8</priority></url>
+  <url><loc>/project-types.php</loc><priority>0.8</priority></url>
+  <url><loc>/privacy-policy.php</loc><priority>0.3</priority></url>
+  <url><loc>/terms-and-conditions.php</loc><priority>0.3</priority></url>
+  <url><loc>/sitemap.php</loc><priority>0.4</priority></url>
+</urlset>
